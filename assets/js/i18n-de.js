@@ -138,7 +138,7 @@ window.I18N_DE = {
   "pri.med": "Mittel",
 
   "cg.title": "Campus Guide",
-  "cg.pos": "Projekt 1 von 4",
+  "cg.pos": "Projekt 2 von 4",
   "cg.dek": "Eine Web-App, die Erstsemester vom Eingang zum Hörsaal führt, getestet mit Studierenden auf dem Campus.",
   "cg.alt1": "Startbildschirm des Campus Guide mit Raumsuche",
   "cg.alt2": "Route im Campus Guide auf einem Grundriss eingezeichnet",
@@ -214,7 +214,7 @@ window.I18N_DE = {
   "cg.rf.2": "Vier Testpersonen genügen, um die großen Probleme zu finden, aber nicht, um einen allgemeinen Wert zu behaupten. Und beim nächsten Mal würde ich das Brainstorming auf einem gemeinsamen Board durchführen, wie wir es im Bericht festgehalten haben.",
 
   "nf.title": "Sprachen lernen mit Netflix",
-  "nf.pos": "Projekt 2 von 4",
+  "nf.pos": "Projekt 3 von 4",
   "nf.dek": "Eine UX-Studie zu Netflix: Umfrage, Persona, Tests der aktuellen App und ein Konzept für einen Sprachlernmodus.",
   "nf.alt.concept": "Konzeptbild eines Bereichs „Sprache lernen“ mit Sprache, Niveau, passenden Titeln und einer Fortschrittskarte",
   "nf.f.context": "Kurs Mensch-Computer-Interaktion, ISFATES. L2, Semester 3",
@@ -275,7 +275,7 @@ window.I18N_DE = {
   "nf.rf.3": "Dies ist eine akademische Studie zu einem Produkt eines Dritten. Sie steht in keiner Verbindung zu Netflix, und alle Netflix-Namen gehören ihren Inhabern.",
 
   "cm.title": "Kamerun, Afrika in Miniatur",
-  "cm.pos": "Projekt 3 von 4",
+  "cm.pos": "Projekt 4 von 4",
   "cm.dek": "Ein mobiles Tourismuskonzept für Naturstätten in Kamerun. Auf Französisch: <span lang=\"fr\">Le Cameroun, l'Afrique en miniature</span>.",
   "cm.alt.cover": "Illustration zweier Smartphone-Bildschirme mit stilisierten kamerunischen Landschaften und vier Abschnitts-Tabs",
   "cm.f.context": "Kurs Grafik- und Webdesign. L1. Überarbeitung in Semester 5",
@@ -315,7 +315,7 @@ window.I18N_DE = {
   "s.positioning": "Positionierung",
   "s.personas": "Personas und Erlebniskarten",
   "s.mockup": "Vom Test zum Farbmockup",
-  "eco.pos": "Projekt 4 von 4",
+  "eco.pos": "Projekt 1 von 4",
   "eco.title": "Discover Cameroon: Ökotourismus-Plattform",
   "eco.dek": "Das zweite Leben meines Kamerun-Projekts: eine Website, mit der Reisende Naturstätten finden, bei geprüften lokalen Anbietern buchen und ihre Reise vorbereiten. Diesmal auf Basis von Forschung und einem Nutzertest.",
   "eco.f.context": "Kurs Ergonomie von Oberflächen und Web. L3, Semester 5",
