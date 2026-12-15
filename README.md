@@ -30,3 +30,6 @@ Ouvrir `index.html` dans un navigateur, ou lancer `python3 -m http.server` dans 
 - `#campus-guide`, `#netflix`, `#cameroon`, `#student-guide`
 - `#campus-guide/user-research`, `#netflix/usability-test`, etc. (section précise d'une étude de cas)
 - `?lang=de` ouvre le site en allemand.
+
+## Après une modification de CSS ou de JavaScript
+Dans `index.html`, changer la date après `?v=` sur les lignes de `style.css`, `i18n-de.js` et `app.js` (par exemple `?v=2027-01-10`). Ainsi, les navigateurs chargent la nouvelle version au lieu de celle gardée en cache.
