@@ -13,14 +13,14 @@
     en: {
       dark: 'Dark', light: 'Light', toDark: 'Switch to dark mode', toLight: 'Switch to light mode',
       copy: 'Copy address', copied: 'Copied', copiedStatus: 'Email address copied',
-      subject: 'Internship from April 2027',
+      subject: 'Internship from March 2027',
       base: 'Grace Tiokam | UX/UI Portfolio',
       titles: { 'campus-guide': 'Campus Guide', netflix: 'Learning a Language with Netflix', cameroon: 'Cameroon, Africa in Miniature', 'student-guide': 'International Student Guide', aufgabenmanagement: 'AufgabenManagement', 'playwright-tests': 'Playwright Reservation Tests', door: 'Door State Machine', ecotourism: 'Discover Cameroon: Ecotourism Platform' }
     },
     de: {
       dark: 'Dunkel', light: 'Hell', toDark: 'Zum dunklen Modus wechseln', toLight: 'Zum hellen Modus wechseln',
       copy: 'Adresse kopieren', copied: 'Kopiert', copiedStatus: 'E-Mail-Adresse kopiert',
-      subject: 'Praktikum ab April 2027',
+      subject: 'Praktikum ab März 2027',
       base: 'Grace Tiokam | UX/UI-Portfolio',
       titles: { 'campus-guide': 'Campus Guide', netflix: 'Sprachen lernen mit Netflix', cameroon: 'Kamerun, Afrika in Miniatur', 'student-guide': 'International Student Guide', aufgabenmanagement: 'AufgabenManagement', 'playwright-tests': 'Reservierungstests mit Playwright', door: 'Zustandsautomat Door', ecotourism: 'Discover Cameroon: Ökotourismus-Plattform' }
     }

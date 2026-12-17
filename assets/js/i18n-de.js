@@ -13,7 +13,7 @@ window.I18N_DE = {
 
   "hero.h1": "Erst verstehen, dann gestalten, dann bauen.",
   "hero.lede": "<strong>Ich bin Grace Tiokam.</strong> Ich beginne bei den Menschen, die ein Produkt nutzen werden: Wer sind sie, was hält sie auf, was wollen sie erreichen? Dann skizziere, prototype und teste ich, bevor ich baue. Ich studiere Web Engineering in einem deutsch-französischen Studiengang und arbeite auf Französisch, Englisch und Deutsch.",
-  "hero.status": "Ich suche ein UX/UI-Praktikum ab April 2027 in der Nähe von Saarbrücken",
+  "hero.status": "Ich suche ein sechsmonatiges UX/UI-Praktikum ab März 2027 in der Nähe von Saarbrücken",
   "hero.cta": "Meine Projekte entdecken",
   "hero.cta2": "Kontakt aufnehmen",
   "hero.alt": "Porträt von Grace Tiokam im schwarzen Blazer vor grauem Hintergrund",
@@ -51,7 +51,7 @@ window.I18N_DE = {
 
   "ab.h2": "Über mich",
   "ab.p1": "Ich studiere Web Engineering in einem deutsch-französischen Studiengang, und ich mag den Moment, in dem ein verwirrender Bildschirm plötzlich klar wird.",
-  "ab.p2": "Ich bin Bachelorstudentin der Informatik und des Web Engineering im binationalen Studiengang ISFATES (HTW Saar und Université de Lorraine). Mein Interesse gilt UX/UI-Design und der Gestaltung digitaler Produkte. Meine Grundlagen in der Webentwicklung helfen mir, mit Entwickelnden zu sprechen, und ich prüfe Ideen mit den Menschen, die sie nutzen werden.",
+  "ab.p2": "Ich bin Studentin im deutsch-französischen Doppelabschluss Informatik und Web Engineering am DFHI (HTW Saar / Université de Lorraine). Ich verbinde nutzerzentriertes Design mit Kenntnissen in der Softwareentwicklung und bringe Erfahrung in einem interkulturellen, mehrsprachigen Umfeld mit.",
   "ab.p3": "Ich bin in Kamerun aufgewachsen, habe die Schule in Douala abgeschlossen und studiere jetzt zwischen Frankreich und Deutschland. Die Arbeit in drei Sprachen und zwei Hochschulsystemen hat mich gelehrt, mich schnell anzupassen und unterschiedlichen Zielgruppen Dinge klar zu erklären.",
   "ab.exp": "Berufserfahrung",
   "ab.exp.date": "Seit Mai 2026",
@@ -80,8 +80,8 @@ window.I18N_DE = {
   "ab.lang.2": "Englisch, fließend",
   "ab.lang.3": "Deutsch, B2",
 
-  "ct.h2": "Wie wäre es, wenn wir zusammenarbeiten? Ab April 2027?",
-  "ct.lead": "Ich bin derzeit auf der Suche nach einem Pflichtpraktikum, das im April 2027 beginnt und in den Bereichen UX/UI-Design, Produktdesign oder Front-End-Entwicklung mit Schwerpunkt auf UX stattfindet.",
+  "ct.h2": "Wie wäre es, wenn wir zusammenarbeiten? Ab März 2027?",
+  "ct.lead": "Ab März 2027 suche ich ein sechsmonatiges Pflichtpraktikum im Bereich UX/UI, Product Design oder Web Engineering mit UX-Fokus.",
   "ct.mail": "E-Mail schreiben",
   "ct.li": "LinkedIn-Profil",
   "ct.wa": "Per WhatsApp schreiben",
