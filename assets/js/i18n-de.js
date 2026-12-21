@@ -406,7 +406,7 @@ window.I18N_DE = {
   "sg.f.context": "DFHI-ISFATES, in Zusammenarbeit mit Herrn Hoffmann",
   "sg.f.status": "Gedruckter Leitfaden in Finalisierung. Website wartet auf die Freigabe durch das DFHI, noch nicht veröffentlicht",
   "sg.f.role": "Recherche, Redaktion, Informationsstruktur, Layout, UX-Leitung der Website und Faktenprüfung",
-  "sg.f.format": "Druck: Canva, A5, 64 Seiten. Web: statische Website, 40 Seiten auf Französisch und 40 auf Deutsch (Dezember 2026)",
+  "sg.f.format": "Druck: Canva, A4, 64 Seiten. Web: statische Website, 40 Seiten auf Französisch und 40 auf Deutsch (Dezember 2026)",
   "sg.ov.1": "Studierende aus Nicht-EU-Ländern, die den Studiengang ISFATES beginnen, müssen vor und während des Studiums viele Verwaltungsschritte bewältigen: Bewerbung, Immatrikulation, Visum, Krankenversicherung, Wohnungssuche und den Wechsel zwischen Frankreich und Deutschland. Studierende aus Kamerun kommen zum Beispiel über eine Partnerschaft mit HITAS Douala. Sie beginnen in Metz an der Université de Lorraine und setzen das Studium dann in Saarbrücken an der HTW Saar fort. L2-Studierende der Fachrichtung GCME haben zusätzlich einen Standort in Luxemburg.",
   "sg.ov.2": "Die Informationen liegen auf verschiedenen Hochschulwebsites, in offiziellen Portalen und in internen Dokumenten. Verfahren, Zuständigkeiten und Fristen unterscheiden sich je nach Land und Situation.",
   "sg.pb.1": "Wie lassen sich verstreute, teils komplexe Verwaltungsinformationen so strukturieren, dass eine neue internationale Studentin oder ein neuer internationaler Student erkennt, was für sie oder ihn gilt, wann gehandelt werden muss und was als Nächstes kommt?",
