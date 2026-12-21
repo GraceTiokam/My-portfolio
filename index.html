@@ -13,7 +13,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&family=Mansalva&display=swap">
-    <link rel="stylesheet" href="assets/css/style.css?v=2026-12-15c">
+    <link rel="stylesheet" href="assets/css/style.css?v=2026-12-21">
     <style>
         /* Cameroon page: screen template (from cameroon-cover.html), scoped to .desktop-container */
         .desktop-container { width: 100%; max-width: 1280px; margin: 8px auto 40px; font-family: "Inter", "Hanken Grotesk", sans-serif; color: #4a2c14; }
@@ -97,9 +97,22 @@
             <div class="wrap">
                 <div class="sec-head">
                     <h2 data-i18n="pr.h2">Selected Projects</h2>
-                    <p data-i18n="pr.sub">Four UX/UI projects: the problem, the method, what I made myself and what I would do differently.</p>
+                    <p data-i18n="pr.sub">Five UX/UI projects: the problem, the method, what I made myself and what I would do differently.</p>
                 </div>
                 <div class="works">
+                    <a class="work" href="#student-guide">
+                        <div class="work-media"><div class="phones">
+                            <img src="assets/img/sgw-home-mobile.jpg" width="520" height="1125" alt="Guide website on a phone: yellow header, title Guide de l'Isfatessien·ne, search button and the question Where are you?" data-i18n-alt="sg.alt.webhome" loading="lazy">
+                            <img src="assets/img/sgw-steps-web.jpg" width="520" height="1125" alt="Guide website on a phone: the nine application steps as numbered cards" data-i18n-alt="sg.alt.websteps" loading="lazy">
+                            <img src="assets/img/sgw-visa-mobile.jpg" width="520" height="1125" alt="Guide website on a phone: the page about the French visa" data-i18n-alt="sg.alt.webvisa" loading="lazy">
+                        </div></div>
+                        <div>
+                            <p class="work-meta" data-i18n="pr.sg.meta">DFHI-ISFATES · Professional project · Print guide to bilingual website</p>
+                            <h3><span data-i18n="sg.title">International Student Guide</span></h3>
+                            <p class="sum" data-i18n="pr.sg.sum">A 64-page Canva guide for students from outside the EU, redesigned as a mobile-first website in French and German: content audit, structure by situation, design system with tested contrast and wireframes.</p>
+                            <span class="go"><span data-i18n="pr.read">Read the case study</span> <span class="arr" aria-hidden="true">&gt;</span></span>
+                        </div>
+                    </a>
                     <a class="work" href="#ecotourism">
                         <div class="work-media"><img src="assets/img/eco-cover.jpg" width="1600" height="1003" alt="Home page of the Discover Cameroon colour mockup: headline Travel in Cameroon at the pace of nature, buttons to explore sites and book a stay, a savanna photo and a map of the ten regions" data-i18n-alt="eco.alt.cover" loading="lazy"></div>
                         <div>
@@ -137,22 +150,6 @@
                             <p class="work-meta" data-i18n="pr.cm.meta">L1 · Individual · Reworked in semester 5</p>
                             <h3><span data-i18n="cm.title">Cameroon, Africa in Miniature</span></h3>
                             <p class="sum" data-i18n="pr.cm.sum">My first complete mobile interface in Figma, a tourism concept for natural sites in Cameroon. In semester 5 it became a team project built on research: see Discover Cameroon.</p>
-                            <span class="go"><span data-i18n="pr.read">Read the case study</span> <span class="arr" aria-hidden="true">&gt;</span></span>
-                        </div>
-                    </a>
-                </div>
-
-                <div class="sec-head sub-head">
-                    <h2 data-i18n="pr.also">Also: editorial design</h2>
-                    <p data-i18n="pr.also.sub">Not a digital product, but the same question: how do you make complex information easy to follow?</p>
-                </div>
-                <div class="works">
-                    <a class="work" href="#student-guide">
-                        <div class="work-media contain"><img src="assets/img/guide-cover.jpg" width="297" height="427" alt="Guide cover: title, subtitle and logos of the partner institutions over a group photo of students" data-i18n-alt="sg.alt.cover" loading="lazy"></div>
-                        <div>
-                            <p class="work-meta" data-i18n="pr.sg.meta">DFHI-ISFATES · Canva, A5, 64 pages · In finalisation</p>
-                            <h3><span data-i18n="sg.title">International Student Guide</span></h3>
-                            <p class="sum" data-i18n="pr.sg.sum">A practical guide that turns scattered administrative rules into a clear timeline for students joining the Franco-German programme from outside the EU.</p>
                             <span class="go"><span data-i18n="pr.read">Read the case study</span> <span class="arr" aria-hidden="true">&gt;</span></span>
                         </div>
                     </a>
@@ -213,6 +210,8 @@
                                     <p data-i18n="ab.exp.org">DFHI (Deutsch-Französisches Hochschulinstitut), Saarbrücken</p>
                                     <ul>
                                         <li data-i18n="ab.exp.b1">Creating a practical guide for students from non-EU countries (admission, visa, housing, daily life) in Canva</li>
+                                        <li data-i18n="ab.exp.b5">UX/UI redesign of the guide as a bilingual website (French and German), on my own initiative and approved by the institute: content audit, structure by user situation, design system and wireframes</li>
+                                        <li data-i18n="ab.exp.b6">Mobile-first, accessible design (WCAG AA contrast, 48 px touch targets), built as a static site with an AI assistant</li>
                                         <li data-i18n="ab.exp.b2">Writing video scripts and preparing presentation materials for the institute</li>
                                         <li data-i18n="ab.exp.b3">Co-organising events such as open days and partnership signings</li>
                                         <li data-i18n="ab.exp.b4">Intercultural support for international students</li>
@@ -821,19 +820,25 @@
         <div class="wrap case-head">
             <div class="pos">
                 <a class="back" href="#projects">&lt; <span data-i18n="cs.all">All projects</span></a>
-                <span class="count" data-i18n="sg.pos">Editorial project</span>
+                <span class="count" data-i18n="sg.pos">Professional project</span>
             </div>
             <h1 data-i18n="sg.title">International Student Guide</h1>
-            <p class="dek" data-i18n="sg.dek">A practical guide that turns scattered administrative rules into a clear timeline for students joining the Franco-German programme from outside the EU.</p>
+            <p class="dek" data-i18n="sg.dek">A practical guide for students joining the Franco-German programme from outside the EU: first a 64-page Canva document, then redesigned as a mobile-first website in French and German.</p>
             <dl class="facts">
                 <div><dt data-i18n="f.context">Context</dt><dd data-i18n="sg.f.context">DFHI-ISFATES, in collaboration with M. Hoffmann</dd></div>
-                <div><dt data-i18n="f.status">Status</dt><dd data-i18n="sg.f.status">In finalisation</dd></div>
-                <div><dt data-i18n="f.role">My part</dt><dd data-i18n="sg.f.role">Research, writing, information structure and layout</dd></div>
-                <div><dt data-i18n="f.format">Format</dt><dd data-i18n="sg.f.format">Canva, A5, 64 pages</dd></div>
+                <div><dt data-i18n="f.status">Status</dt><dd data-i18n="sg.f.status">Print guide in finalisation. Website awaiting approval by the DFHI, not published yet</dd></div>
+                <div><dt data-i18n="f.role">My part</dt><dd data-i18n="sg.f.role">Research, writing, information structure, layout, UX direction of the website and fact-checking</dd></div>
+                <div><dt data-i18n="f.format">Format</dt><dd data-i18n="sg.f.format">Print: Canva, A5, 64 pages. Web: static site, 40 pages in French and 40 in German (December 2026)</dd></div>
+                <div><dt data-i18n="f.tools">Tools</dt><dd data-i18n="sg.f.tools">Canva, HTML, CSS, JavaScript, Python, GitHub, AI assistant (Claude)</dd></div>
             </dl>
             <nav class="chips" aria-label="In this case study" data-i18n-aria="cs.jump">
                 <a href="#student-guide/structure" data-i18n="chip.structure">Structure</a>
                 <a href="#student-guide/design" data-i18n="chip.design">Design Choices</a>
+                <a href="#student-guide/web" data-i18n="chip.web">From Print to Web</a>
+                <a href="#student-guide/sitemap" data-i18n="chip.sitemap">Site Structure</a>
+                <a href="#student-guide/wireframes" data-i18n="chip.wireframes">Wireframes</a>
+                <a href="#student-guide/system" data-i18n="chip.system">Design System</a>
+                <a href="#student-guide/ai" data-i18n="chip.ai">Working with AI</a>
                 <a href="#student-guide/accuracy" data-i18n="chip.accuracy">Accuracy</a>
                 <a href="#student-guide/reflection" data-i18n="chip.reflection">Reflection</a>
             </nav>
@@ -875,6 +880,57 @@
                 </ul>
             </div></section>
 
+            <section class="story" id="student-guide-web"><h2 data-i18n="s.web">From print to web</h2><div class="body">
+                <p data-i18n="sgw.wb.1">The Canva guide works when you leaf through it. But students look for one answer at one precise moment, often on a phone: how much does the visa validation cost, who do I contact in Saarbrücken? On a phone, a QR code is useless and enlarged illustrations become blurry. On my own initiative, and with the agreement of the DFHI, I redesigned the guide as a website.</p>
+                <h3 data-i18n="sgw.au.h">Audit</h3>
+                <p data-i18n="sgw.au.1">I started with an audit of the whole guide and of the first one-page website. The content was rich and mostly reliable. The problem was the order and the medium:</p>
+                <ul>
+                    <li data-i18n="sgw.au.l1"><strong>Ordered like a document.</strong> The guide follows the first year in order, while students search for a precise answer.</li>
+                    <li data-i18n="sgw.au.l2"><strong>Duplicates.</strong> Funding, health insurance, contacts and re-registration appeared two to four times, sometimes with different amounts.</li>
+                    <li data-i18n="sgw.au.l3"><strong>No dates.</strong> About forty amounts and deadlines change every year, and none showed when it was last checked.</li>
+                    <li data-i18n="sgw.au.l4"><strong>Mobile problems.</strong> 4.3 MB of images, both languages loaded at once, spaced capitals that cut long German words, and orange text on white at a contrast of 2.5:1 instead of 4.5:1.</li>
+                </ul>
+                <div class="fig-row">
+                    <figure class="fig"><img src="assets/img/guide-steps.jpg" width="273" height="388" alt="Canva page titled 9 major operational steps: a numbered route drawn as an illustration" data-i18n-alt="sgw.alt.before" loading="lazy"><figcaption data-i18n="sgw.cap.before">Before: the nine steps as a printed page (Canva)</figcaption></figure>
+                    <figure class="fig"><img src="assets/img/sgw-steps-web.jpg" width="520" height="1125" alt="Website page on a phone: the same nine steps as numbered cards that open the details, with the date of the last check" data-i18n-alt="sgw.alt.after" loading="lazy"><figcaption data-i18n="sgw.cap.after">After: the same steps as cards on a phone, each one leads to its details</figcaption></figure>
+                </div>
+            </div></section>
+
+            <section class="story" id="student-guide-sitemap"><h2 data-i18n="s.sitemap">Site structure</h2><div class="body">
+                <p data-i18n="sgw.sm.1">I reorganised the content by situation instead of by the order of the Canva pages: nine sections such as Apply, Get the French visa, Settle in Metz or Live in Saarbrücken, plus tools available on every page (search, calendar of deadlines, contacts, FAQ, glossary). Content that appeared in several places is now written once. Each country has a colour (France blue, Germany black, Luxembourg light blue), and every page exists in French and in German with its own address.</p>
+                <p data-i18n="sgw.sm.2">A mapping table links every Canva page to its place on the site, so that no content is lost. I also described four priority journeys: admitted and still at home, visa in progress, first weeks in Metz, and moving to another country in L2. They come from the content of the guide. They are hypotheses, not personas validated by interviews.</p>
+                <figure class="fig"><img src="assets/img/sgw-sitemap.jpg" width="1440" height="1727" alt="Site map: nine numbered section cards, each with its pages, and a dashed card for the tools available everywhere" data-i18n-alt="sgw.alt.sitemap" loading="lazy"><figcaption data-i18n="sgw.cap.sitemap">Site map from the design dossier: nine sections by situation, plus shared tools (French)</figcaption></figure>
+            </div></section>
+
+            <section class="story" id="student-guide-wireframes"><h2 data-i18n="s.wireframes">Wireframes</h2><div class="body">
+                <p data-i18n="sgw.wf.1">The home page asks “Where are you?” and replaces the two tables of contents of the print guide. Inner pages give the essentials first (time, cost, date, then the obligation) and the details after, folded on mobile.</p>
+                <p data-i18n="sgw.wf.2">I chose not to use a bottom tab bar on mobile: it conflicts with the browser bar and repeats the header. Buttons to the previous and next step close each page instead.</p>
+                <figure class="fig"><img src="assets/img/sgw-wireframes.jpg" width="1440" height="2096" alt="Desktop and mobile wireframes of the home page and of an inner page about the visa, with notes under each pair" data-i18n-alt="sgw.alt.wireframes" loading="lazy"><figcaption data-i18n="sgw.cap.wireframes">Wireframes of the home page and an inner page, desktop and mobile (French)</figcaption></figure>
+            </div></section>
+
+            <section class="story" id="student-guide-system"><h2 data-i18n="s.system">Design system</h2><div class="body">
+                <p data-i18n="sgw.ds.1">I kept what makes the guide recognisable: the DFHI-ISFATES yellow, black, orange and blue, the League Spartan headings and the friendly tone. I dropped what only works on paper: torn-paper edges, large banner photos and spaced capitals.</p>
+                <ul>
+                    <li data-i18n="sgw.ds.l1"><strong>Colours tested for contrast.</strong> Brand orange and blue are used only as backgrounds. For text, darker versions pass WCAG AA, for example orange text #A85A00 at 5.1:1.</li>
+                    <li data-i18n="sgw.ds.l2"><strong>Four callout types</strong> instead of one: mandatory, deadline, tip, and “check on the official site”.</li>
+                    <li data-i18n="sgw.ds.l3"><strong>Mobile rules.</strong> One column, 48 px touch targets, lines of about 70 characters, and automatic hyphenation so long German words stay on screen.</li>
+                    <li data-i18n="sgw.ds.l4"><strong>Reusable components.</strong> Step cards, the key figures of a step (time, cost, where), accordions for the FAQ, and contact cards with their official source.</li>
+                </ul>
+                <figure class="fig"><img src="assets/img/sgw-design-system.jpg" width="1440" height="2286" alt="Design system sheet: colour swatches with contrast ratios, type scale, spacing rules, buttons, year badges, four callout types, step cards, accordion and contact card" data-i18n-alt="sgw.alt.system" loading="lazy"><figcaption data-i18n="sgw.cap.system">Design system: colours with their contrast ratios, typography, spacing and components (French)</figcaption></figure>
+                <h3 data-i18n="sgw.bd.h">Build and accessibility</h3>
+                <p data-i18n="sgw.bd.1">The site is static, for hosting on GitHub Pages. Each topic is written once as a bilingual fragment, and a Python script generates the French and German pages, the search index and the navigation. Pages have a skip link, a visible focus, support for reduced motion, image sizes that prevent layout shifts, and a “last checked” date.</p>
+                <div class="fig-row phones3">
+                    <figure class="fig"><img src="assets/img/sgw-home-mobile.jpg" width="520" height="1125" alt="Home page on a phone: title, search, calendar and the question Where are you?" data-i18n-alt="sgw.alt.home" loading="lazy"></figure>
+                    <figure class="fig"><img src="assets/img/sgw-steps-web.jpg" width="520" height="1125" alt="Apply page on a phone: nine numbered step cards" data-i18n-alt="sg.alt.websteps" loading="lazy"></figure>
+                    <figure class="fig"><img src="assets/img/sgw-visa-mobile.jpg" width="520" height="1125" alt="French visa page on a phone" data-i18n-alt="sg.alt.webvisa" loading="lazy"></figure>
+                </div>
+            </div></section>
+
+            <section class="story" id="student-guide-ai"><h2 data-i18n="s.ai">Working with AI</h2><div class="body">
+                <p data-i18n="sgw.ai.1">I made the website with an AI assistant (Claude). I set the direction and the constraints, chose between the proposals, reviewed every version and asked for changes. Under my guidance, the assistant drafted the audit, the design dossier and the wireframes, and wrote the code. The project history on GitHub shows this.</p>
+                <p data-i18n="sgw.ai.2">What I learned: an assistant produces options quickly, but the decisions stay mine. Which content goes where, what to keep from the brand, and which facts to confirm with the administration before anything is published.</p>
+            </div></section>
+
             <section class="story" id="student-guide-accuracy"><h2 data-i18n="s.accuracy">Accuracy</h2><div class="body">
                 <p data-i18n="sg.ac.1">With administrative content, a wrong detail can cost a student a deadline or a visa. So checking the facts was part of the design work:</p>
                 <ul>
@@ -882,12 +938,14 @@
                     <li data-i18n="sg.ac.l2">Details that change, such as fees, deadlines and grant amounts, are rechecked before publication. Where a fee could not be confirmed, the guide points to the official page instead of printing a number.</li>
                     <li data-i18n="sg.ac.l3">The French or German quota status is kept apart from the study location, because every student starts in Metz. The quota status affects the administrative assignment and when the DFH grant is paid.</li>
                     <li data-i18n="sg.ac.l4">Residence rights after studying distinguish a Bachelor from a Master. The APS is covered only for a Master's degree.</li>
+                    <li data-i18n="sg.ac.l5">For the website, the audit lists 18 points to settle with the administration before publication, such as a link to a look-alike domain (ame1i.fr instead of ameli.fr), two different amounts for the same grant, and a Luxembourg procedure that linked to the German foreign office.</li>
                 </ul>
             </div></section>
 
             <section class="story" id="student-guide-reflection"><h2 data-i18n="s.reflection">Reflection and next steps</h2><div class="body">
                 <p data-i18n="sg.rf.1">Designing an information document is more than layout and type. Choosing, ordering and verifying the content matters as much. A timeline helps match rules to real moments, but it forces care with special cases, country-specific procedures and facts that change.</p>
-                <p data-i18n="sg.rf.2">The guide is still being finalised and has not been tested with students, so I make no claim about results. Next steps: the final content check, updating the details that change, and a test with students from the target group. Can they find what they need quickly, follow the order of the steps, and understand the critical warnings?</p>
+                <p data-i18n="sg.rf.3">Moving to the web showed me that the same content needs a different structure. A document is read in order. A website is searched, often on a phone, by someone with one question.</p>
+                <p data-i18n="sg.rf.2">Neither the print guide nor the website has been tested with students yet, so I make no claim about results. The website is waiting for approval by the DFHI and is not published. Next steps: settle the open points with the administration, publish, then test with about five students from the target group. Can they find what they need quickly, follow the order of the steps, and understand the critical warnings?</p>
             </div></section>
         </div>
         <div class="wrap pn">
@@ -1309,7 +1367,7 @@ public boolean isReserveButtonEnabled() {
     </div>
 </footer>
 
-<script src="assets/js/i18n-de.js?v=2026-12-15c"></script>
-<script src="assets/js/app.js?v=2026-12-15c"></script>
+<script src="assets/js/i18n-de.js?v=2026-12-21"></script>
+<script src="assets/js/app.js?v=2026-12-21"></script>
 </body>
 </html>
